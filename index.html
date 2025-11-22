@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Baristas - Tu Café Favorito</title>
+    <link rel="icon" type="image/jpeg" href="imagen.jpg/Peugeot.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <link rel="icon" class="ico" href="imagen.jpg/7fd70e79-c14c-483a-856e-36368078460a.jpg">
+  <body>
+    <header>
+      <div class="container-hero">
+        <div class="container hero">
+          <div class="customer-support">
+            <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            <div class="content-customer-support">
+              <span class="text">Soporte al cliente</span>
+              <span class="number">829-882-6236</span>
+            </div>
+          </div>
+
+          <div class="container-logo">
+            <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+            <h1 class="logo"><a href="#banner">Baristas</a></h1>
+          </div>
+
+          <div class="container-user">
+            <a href="#" class="link-user" aria-label="Iniciar sesión o ver perfil de usuario">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="link-cart" id="cart-icon-button" aria-label="Ver carrito de compras">
+              <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              <div class="content-shopping-cart">
+                <span class="text">Carrito</span>
+                <span class="number">(<span id="cart-count-number">0</span>)</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-navbar">
+        <nav class="navbar container">
+          <button class="menu-toggle" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+          <ul class="menu">
+            <li><a href="#banner">Inicio</a></li>
+            <li><a href="file:///C:/Users/walton/Downloads/Website-Cafeteria-HTML-y-CSS-main/Website-Cafeteria-HTML-y-CSS-main/Variedad%20de%20Caf%C3%A9s%20-%20Baristas.html">Variedad de Café</a></li>
+            <li><a href="#blogs">Blog</a></li>
+          </ul>
+
+          <form class="search-form" id="search-form">
+            <label for="search-input" class="visually-hidden">Buscar productos</label>
+            <input type="search" id="search-input" placeholder="Buscar..." />
+            <button type="submit" class="btn-search" id="search-button" aria-label="Realizar búsqueda">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+          </form>
+        </nav>
+      </div>
+    </header>
+
+    <section class="banner" id="banner">
+      <div class="content-banner">
+        <p>Café Delicioso</p>
+        <h2>100% Natural <br />Café Fresco</h2>
+        <a href="#top-products">Comprar ahora</a>
+      </div>
+    </section>
+
+    <main class="main-content">
+      <section class="container container-features">
+        <div class="card-feature">
+          <i class="fa-solid fa-plane-up" aria-hidden="true"></i>
+          <div class="feature-content">
+            <span>Envío gratuito a nivel mundial</span>
+            <p>En pedido superior a $150</p>
+          </div>
+        </div>
+        <div class="card-feature">
+          <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+          <div class="feature-content">
+            <span>Contrareembolso</span>
+            <p>100% garantía de devolución de dinero</p>
+          </div>
+        </div>
+        <div class="card-feature">
+          <i class="fa-solid fa-gift" aria-hidden="true"></i>
+          <div class="feature-content">
+            <span>Tarjeta regalo especial</span>
+            <p>Ofrece bonos especiales con regalo</p>
+          </div>
+        </div>
+        <div class="card-feature">
+          <i class="fa-solid fa-headset" aria-hidden="true"></i>
+          <div class="feature-content">
+            <span>Servicio al cliente 24/7</span>
+            <p>LLámenos 24/7 al 123-456-7890</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container top-categories" id="top-categories">
+        <h2 class="heading-1">Mejores Categorías</h2>
+        <div class="container-categories">
+          <div class="card-category category-moca">
+            <p>Café moca</p>
+            <a href="variedad-cafe.html" class="category-link">Ver más</a>
+          </div>
+          <div class="card-category category-expreso">
+            <p>Expreso Americano</p>
+            <a href="variedad-cafe.html" class="category-link">Ver más</a>
+          </div>
+          <div class="card-category category-capuchino">
+            <p>Capuchino</p>
+            <a href="variedad-cafe.html" class="category-link">Ver más</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container top-products" id="top-products">
+        <h2 class="heading-1">Mejores Productos</h2>
+        <div class="container-options">
+          <span class="active">Destacados</span>
+          <span>Más recientes</span>
+          <span>Mejores Vendidos</span>
+        </div>
+
+        <div class="container-products">
+          <div class="card-product" data-category="irish">
+            <div class="container-img">
+              <img src="imagen.jpg/6eaf0aae-5067-4a63-a277-628d0965deba.jpg" alt="Café Irish especiado servido en copa" />
+              <span class="discount">-13%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-irish">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-irish">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Irish</a></h3>
+              <p class="description">Un clásico reconfortante con un toque especiado. Ideal para calentar el alma.</p>
+              <button class="add-cart" data-id="prod-irish" data-name="Cafe Irish" data-price="4.60" data-image="imagen.jpg/Spiced Irish Coffee.jpg" aria-label="Añadir Cafe Irish al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$4.60 <span class="original-price">$5.30</span></p>
+            </div>
+          </div>
+          <div class="card-product" data-category="ingles">
+            <div class="container-img">
+                <img src="imagen.jpg/8994b0e3-99d1-49be-9e7e-1263e0bd2661.jpg" alt="Café Inglés con espuma" />
+              <span class="discount">-22%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-ingles">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-ingles">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 3 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Inglés</a></h3>
+              <p class="description">Suave y cremoso, una opción elegante para disfrutar en cualquier momento.</p>
+              <button class="add-cart" data-id="prod-ingles" data-name="Cafe Inglés" data-price="5.70" data-image="imagen.jpg/hola35435.webp" aria-label="Añadir Cafe Inglés al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$5.70 <span class="original-price">$7.30</span></p>
+            </div>
+          </div>
+          <div class="card-product" data-category="australiano">
+            <div class="container-img">
+              <img src="imagen.jpg/cafe232.jpg" alt="A white ceramic cup filled with Australian-style coffee featuring intricate latte art in the shape of a leaf, resting on a matching saucer with a spoon on a polished wooden table in a cozy café setting. The atmosphere is calm and inviting, with glasses of water and cutlery in the background suggesting a relaxed coffee break." />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-australiano">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-australiano">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Australiano</a></h3>
+              <p class="description">Un favorito local con un latte art perfecto. Sabor intenso y equilibrado.</p>
+              <button class="add-cart" data-id="prod-australiano" data-name="Cafe Australiano" data-price="3.20" data-image="imagen.jpg/Ora Speciality Coffee, Parkington St_ Kew….jpg" aria-label="Añadir Cafe Australiano al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$3.20</p>
+            </div>
+          </div>
+          <div class="card-product" data-category="helado">
+            <div class="container-img">
+              <img src="imagen.jpg/1600w-TpEYP1lLwMc.webp" alt="Vaso de Café Helado con crema" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-helado">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-helado">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Helado</a></h3>
+              <p class="description">Perfecto para refrescar tus días. Cremoso y con el dulzor justo.</p>
+              <button class="add-cart" data-id="prod-helado" data-name="Cafe Helado" data-price="5.60" data-image="imagen.jpg/f1a93d44-a9cb-4e24-991f-ac410958fb7d.jpg" aria-label="Añadir Cafe Helado al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$5.60</p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="colombiano">
+            <div class="container-img">
+              <img src="imagen.jpg/Granos de café tostados café rico ensueñ….jpg" alt="Café Colombiano Premium" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-colombiano">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-colombiano">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Café Colombiano</a></h3>
+              <p class="description">Granos selectos de Colombia, con notas afrutadas y cuerpo medio.</p>
+              <button class="add-cart" data-id="prod-colombiano" data-name="Café Colombiano" data-price="7.50" data-image="imagen.jpg/nuevo-cafe1.jpg" aria-label="Añadir Café Colombiano al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$7.50</p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="etiopia">
+            <div class="container-img">
+              <img src="imagen.jpg/f1463414-743b-4411-b90e-b4afc4711450.jpg" alt="Café Etiopía Yirgacheffe" />
+              <span class="discount">-10%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-etiopia">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-etiopia">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Café Etiopía</a></h3>
+              <p class="description">Directo de Yirgacheffe, conocido por sus notas florales y cítricas.</p>
+              <button class="add-cart" data-id="prod-etiopia" data-name="Café Etiopía" data-price="9.00" data-original-price="10.00" data-image="imagen.jpg/nuevo-cafe2.jpg" aria-label="Añadir Café Etiopía al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$9.00 <span class="original-price">$10.00</span></p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="pack">
+            <div class="container-img">
+              <img src="imagen.jpg/33799b9e-6e2a-4fb7-9a5f-665bd138a4b4.jpg" alt="Pack Variedad de Tueste" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="prod-pack">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="prod-pack">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Pack Degustación</a></h3>
+              <p class="description">Prueba 3 de nuestros mejores tuestes en un práctico pack.</p>
+              <button class="add-cart" data-id="prod-pack" data-name="Pack Degustación" data-price="15.00" data-image="imagen.jpg/nuevo-cafe3.jpg" aria-label="Añadir Pack Degustación al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$15.00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <img src="img/gallery1.jpg" alt="" class="gallery-img-1" />
+        <img src="img/gallery2.jpg" alt="" class="gallery-img-2" />
+        <img src="img/gallery3.jpg" alt="" class="gallery-img-3" />
+        <img src="img/gallery4.jpg" alt="" class="gallery-img-4" />
+        <img src="img/gallery5.jpg" alt="" class="gallery-img-5" />
+      </section>
+
+      <section class="container specials" id="specials">
+        <h2 class="heading-1">Especiales</h2>
+        <div class="container-products">
+          <div class="card-product" data-category="irish-especial">
+            <div class="container-img">
+              <img src="imagen.jpg/900w-ZEoGHSbQAa8.webp" alt="Cafe Irish especial" />
+              <span class="discount">-13%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-irish">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-irish">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Irish</a></h3>
+              <p class="description">Nuestra versión especial del Irish Coffee, con un toque único de la casa.</p>
+              <button class="add-cart" data-id="special-irish" data-name="Cafe Irish Especial" data-price="4.60" data-original-price="5.30" data-image="imagen.jpg/900w-ZEoGHSbQAa8.webp" aria-label="Añadir Cafe Irish especial al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$4.60 <span class="original-price">$5.30</span></p>
+            </div>
+          </div>
+          <div class="card-product" data-category="ingles-especial">
+            <div class="container-img">
+              <img src="imagen.jpg/900w-fcpKq_F2Q48 (1).webp" alt="Café inglés especial" />
+              <span class="discount">-22%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-ingles">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-ingles">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 3 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Inglés</a></h3>
+              <p class="description">La versión mejorada de un clásico, con una espuma inigualable.</p>
+              <button class="add-cart" data-id="special-ingles" data-name="Cafe Inglés Especial" data-price="5.70" data-original-price="7.30" data-image="imagen.jpg/hola%20500pk.webp" aria-label="Añadir Cafe Inglés especial al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$5.70 <span class="original-price">$7.30</span></p>
+            </div>
+          </div>
+          <div class="card-product" data-category="viena">
+            <div class="container-img">
+              <img src="imagen.jpg/babboys.webp" alt="Cafe Vienés especial" />
+              <span class="discount">-30%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-viena">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-viena">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Viena</a></h3>
+              <p class="description">Rico café con crema batida y chocolate. Un postre en una taza.</p>
+              <button class="add-cart" data-id="special-viena" data-name="Cafe Viena Especial" data-price="3.85" data-original-price="5.50" data-image="imagen.jpg/babboys.webp" aria-label="Añadir Cafe Viena especial al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$3.85 <span class="original-price">$5.50</span></p>
+            </div>
+          </div>
+          <div class="card-product" data-category="liqueurs">
+            <div class="container-img">
+              <img src="imagen.jpg/900w-X4Zye5x9s6c.webp" alt="Cafe con Licor especial" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-liqueurs">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-liqueurs">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cafe Liqueurs</a></h3>
+              <p class="description">Café con una selección de licores finos. Solo para adultos.</p>
+              <button class="add-cart" data-id="special-liqueurs" data-name="Cafe Liqueurs Especial" data-price="5.60" data-image="imagen.jpg/hola6p6kl.webp" aria-label="Añadir Cafe Liqueurs especial al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$5.60</p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="cold brew">
+            <div class="container-img">
+              <img src="imagen.jpg/d28418c1-7821-454f-b101-88974691eaaf.jpg" alt="Cold Brew Concentrado" />
+              <span class="discount">-90%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-coldbrew">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-coldbrew">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Cold Brew</a></h3>
+              <p class="description">Café preparado lentamente en frío para un sabor suave y menos ácido.</p>
+              <button class="add-cart" data-id="special-coldbrew" data-name="Cold Brew Concentrado" data-price="6.50" data-original-price="7.65" data-image="imagen.jpg/especial-cafe1.jpg" aria-label="Añadir Cold Brew al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$6.50 <span class="original-price">$7.65</span></p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="otoño">
+            <div class="container-img">
+              <img src="imagen.jpg/3b5e540b-a996-4c74-86bb-c139b63d97bc.jpg" alt="Café con Especias de Otoño" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-otono">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-otono">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Café de Otoño</a></h3>
+              <p class="description">Nuestra mezcla especial con notas cálidas de canela y calabaza.</p>
+              <button class="add-cart" data-id="special-otono" data-name="Café de Otoño" data-price="5.20" data-image="imagen.jpg/especial-cafe2.jpg" aria-label="Añadir Café de Otoño al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$5.20</p>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="kit">
+            <div class="container-img">
+              <img src="imagen.jpg/Get ready to take your espresso to the big leagues….jpg" alt="Kit de Inicio para Barista en Casa" />
+            <span class="discount">-20%</span>
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="special-kit">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="special-kit">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <h3><a href="#">Kit Barista</a></h3>
+              <p class="description">Todo lo que necesitas para preparar café de calidad en casa.</p>
+              <button class="add-cart" data-id="special-kit" data-name="Kit Barista" data-price="24.00" data-original-price="30.00" data-image="imagen.jpg/especial-cafe3.jpg" aria-label="Añadir Kit Barista al carrito">
+                <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+              </button>
+              <p class="price">$24.00 <span class="original-price">$30.00</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comentario: Este es un GIF animado con un efecto de escala -->
+<div class="gif-container">
+  <img src="imagen.jpg/persona tomando cafe.gif" alt="Descripción del GIF" class="gif-animado">
+</div>
+
+      
+      
+    
+
+
+      <section class="container babbuny-products">
+        <h2 class="heading-1">Colaboración Babbuny: Café Frío y Postres</h2>
+        <div class="container-products">
+          <div class="card-product" data-category="babbuny-frio">
+            <div class="container-img">
+              <img src="imagen.jpg/BAB BUNY YT.jpg" alt="Babbuny Café Frío en vaso con hielo" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="babbuny-frio">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="babbuny-frio">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <h3><a href="#">Babbuny Café Frío</a></h3>
+              <p class="description">Disfruta de nuestro delicioso café frío Babbuny, preparado con granos seleccionados y servido con hielo.</p>
+              <p class="price">$3.50</p>
+              <button class="btn btn-button add-cart" data-id="babbuny-frio" data-name="Babbuny Café Frío" data-price="3.50" data-image="imagen.jpg/97hola.webp">Comprar ahora</button>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="babbuny-postre">
+            <div class="container-img">
+              <img src="imagen.jpg/HOLA  BB.jpg" alt="Postre de Chocolate Babbuny con virutas" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="babbuny-chocolate">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="babbuny-chocolate">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <h3><a href="#">Postre de Chocolate Babbuny</a></h3>
+              <p class="description">Un exquisito postre de chocolate que complementa perfectamente tu café frío. ¡Una delicia para los amantes del chocolate!</p>
+              <p class="price">$2.50</p>
+              <button class="btn btn-button add-cart" data-id="babbuny-chocolate" data-name="Postre de Chocolate Babbuny" data-price="2.50" data-image="imagen.jpg/1600w-0gydHYp7IUE.webp">Comprar ahora</button>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="babbuny-frappe">
+            <div class="container-img">
+              <img src="imagen.jpg/HOLA34324.jpg" alt="Babbuny Frappé cremoso con topping rosa" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="babbuny-frappe">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="babbuny-frappe">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <h3><a href="#">Babbuny Frappé</a></h3>
+              <p class="description">Un frappé de café Babbuny, cremoso y refrescante, ideal para los días calurosos.</p>
+              <p class="price">$4.00</p>
+              <button class="btn btn-button add-cart" data-id="babbuny-frappe" data-name="Babbuny Frappé" data-price="4.00" data-image="imagen.jpg/欲張りなSAKURAたち - SAKURA 2015シリーズ と キャラメリー さくら チョコレート ラテ　[Promotion].jpg">Comprar ahora</button>
+            </div>
+          </div>
+
+          <div class="card-product" data-category="babbuny-tarta">
+            <div class="container-img">
+              <img src="imagen.jpg/klk565.jpg" alt="Tarta de Frutas Babbuny con fresas y kiwi" />
+              <div class="button-group">
+                <button class="quick-view-button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+                <button class="wishlist-button" aria-label="Añadir a la lista de deseos" data-id="babbuny-tarta">
+                  <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                </button>
+                <button class="compare-button" aria-label="Comparar producto" data-id="babbuny-tarta">
+                  <i class="fa-solid fa-code-compare" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="content-card-product">
+              <h3><a href="#">Tarta de Frutas Babbuny</a></h3>
+              <p class="description">Tarta fresca de frutas, perfecta para acompañar tu café frío. ¡Un postre ligero y delicioso!</p>
+              <p class="price">$3.00</p>
+              <button class="btn btn-button add-cart" data-id="babbuny-tarta" data-name="Tarta de Frutas Babbuny" data-price="3.00" data-image="imagen.jpg/klk565.jpg">Comprar ahora</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="container blogs" id="blogs">
+          <h2 class="heading-1">Últimos del Blog</h2>
+          <div class="container-blogs">
+              <article class="card-blog">
+                  <div class="container-img">
+                      <img src="imagen.jpg/a266e899-5034-4739-bf5e-3f2fbf481a23.jpg" alt="Imagen Blog 1">
+                      <div class="button-group-blog">
+                          <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a> <a href="#"><i class="fa-solid fa-link"></i></a> </div>
+                  </div>
+                  <div class="content-blog">
+                      <span>12 Julio 2023</span>
+                      <h3><a href="#">Los Secretos del Café de Especialidad</a></h3>
+                      <p>
+                          Descubre qué hace que un café sea de especialidad y cómo disfrutar de
+                          su complejo sabor.
+                      </p>
+                      <a href="#" class="btn-read-more">Leer más</a>
+                  </div>
+              </article>
+              <article class="card-blog">
+                  <div class="container-img">
+                      <img src="imagen.jpg/Guía de calibración del espresso_ Consejos….jpg" alt="Imagen Blog 2">
+                      <div class="button-group-blog">
+                          <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a> <a href="#"><i class="fa-solid fa-link"></i></a> </div>
+                  </div>
+                  <div class="content-blog">
+                      <span>18 Julio 2023</span>
+                      <h3><a href="#">Guía para Preparar el Espresso Perfecto</a></h3>
+                      <p>
+                        Tips y trucos para lograr el espresso ideal en casa, desde la molienda hasta la extracción.
+                      </p>
+                      <a href="#" class="btn-read-more">Leer más</a>
+                  </div>
+              </article>
+              <article class="card-blog">
+                  <div class="container-img">
+                      <img src="imagen.jpg/La mayoría de nosotros disfrutamos de una buena….jpg" alt="Imagen Blog 3">
+                      <div class="button-group-blog">
+                          <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a> <a href="#"><i class="fa-solid fa-link"></i></a> </div>
+                  </div>
+                  <div class="content-blog">
+                      <span>25 Julio 2023</span>
+                      <h3><a href="#">Beneficios Sorprendentes del Café para tu Salud</a></h3>
+                      <p>
+                          Más allá de dar energía, el café tiene propiedades que pueden mejorar tu bienestar general.
+                      </p>
+                      <a href="#" class="btn-read-more">Leer más</a>
+                  </div>
+              </article>
+          </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="container container-footer">
+        <div class="menu-footer">
+          <div class="contact-info">
+            <p class="title-footer">Información de Contacto</p>
+            <ul>
+              <li>Dirección: Pradera del Yaque, Calle 7, Hato del Yaque, Santiago</li>
+              <li>Teléfono: <a href="tel:+18298826236">829-882-6236</a></li>
+              <li>Fax: 55555300</li>
+              <li>Email: <a href="mailto:geraldocaceres@gmail.com">geraldocaceres@gmail.com</a></li>
+            </ul>
+            
+              <!-- Redes sociales en el footer -->
+<div class="social-icons">
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/tu_pagina" class="facebook" target="_blank" aria-label="Visita nuestra página de Facebook">
+    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+  </a>
+
+  <!-- Twitter (X) -->
+  <a href="https://twitter.com/tu_usuario" class="twitter" target="_blank" aria-label="Síguenos en Twitter">
+    <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/tu_canal" class="youtube" target="_blank" aria-label="Visita nuestro canal de YouTube">
+    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+  </a>
+
+  <!-- Pinterest -->
+  <a href="https://www.pinterest.com/tu_usuario" class="pinterest" target="_blank" aria-label="Encuéntranos en Pinterest">
+    <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/tu_usuario" class="instagram" target="_blank" aria-label="Síguenos en Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+<!-- ===== Footer Animado Profesional ===== -->
+<footer id="animated-footer" class="footer-profesional">
+  <div class="footer-content">
+    <h2>Baristas Café</h2>
+    <p>Dirección: Calle 7, Hato del Yaque, Santiago, RD</p>
+    <p>Teléfono: <a href="tel:+18298826236">829-882-6236</a> | Email: <a href="mailto:info@baristas.com">info@baristas.com</a></p>
+    <p class="copyright">© 2025 waltongeraldo Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+        <div class="copyright">
+          <p>© 2025 waltongeraldo. Todos los derechos reservados.</p>
+          <img src="img/payment.png" alt="Métodos de pago aceptados">
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Carrito de Compras</h2>
+            <button class="close-cart" aria-label="Cerrar carrito"><i class="fa-solid fa-times"></i></button>
+        </div>
+        <div class="cart-items-list">
+            <p class="empty-cart-message">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn-checkout">Proceder al Pago</button>
+            <button class="btn-view-cart">Ver Carrito Completo</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay"></div>
+
+    <div class="quick-view-modal">
+        <div class="quick-view-content">
+            <button class="close-quick-view" aria-label="Cerrar vista rápida"><i class="fa-solid fa-times"></i></button>
+            <div class="quick-view-details">
+                <div class="quick-view-image">
+                    <img src="" alt="Imagen del producto">
+                </div>
+                <div class="quick-view-info">
+                    <h3 class="quick-view-name">Nombre del Producto</h3>
+                    <div class="quick-view-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="quick-view-price">$0.00</p>
+                    <p class="quick-view-description">Breve descripción del producto.</p>
+                    <div class="quick-view-actions">
+                        <button class="btn btn-button add-cart-quick-view" data-id="" data-name="" data-price="" data-image="">Añadir al Carrito</button>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-view-overlay"></div>
+
+
+    <script>
+      // Espera a que todo el HTML esté cargado antes de ejecutar el script
+      document.addEventListener('DOMContentLoaded', () => {
+
+        // --- Funcionalidad de Búsqueda ---
+        const searchForm = document.getElementById('search-form');
+        const searchInput = document.getElementById('search-input');
+        const productCards = document.querySelectorAll('.card-product'); // Selecciona todos los productos
+
+        if (searchForm && searchInput && productCards.length > 0) {
+          console.log('Elementos de búsqueda encontrados. Inicializando listener.'); // Log para verificar inicialización
+          searchForm.addEventListener('submit', (event) => {
+            event.preventDefault(); // Evita que la página se recargue
+            const searchTerm = searchInput.value.trim().toLowerCase(); // Obtiene el texto, quita espacios y convierte a minúsculas
+            console.log(`Término de búsqueda ingresado: "${searchTerm}"`); // Log para verificar término
+
+            productCards.forEach(card => {
+                const productName = card.querySelector('h3 a').textContent.toLowerCase();
+                const productDescriptionElement = card.querySelector('.description');
+                const productDescription = productDescriptionElement ? productDescriptionElement.textContent.toLowerCase() : '';
+                const productCategory = card.dataset.category ? card.dataset.category.toLowerCase() : '';
+
+                // Comprueba si el nombre, descripción o categoría incluyen el término de búsqueda
+                if (productName.includes(searchTerm) || productDescription.includes(searchTerm) || productCategory.includes(searchTerm) || searchTerm === '') {
+                    card.style.display = 'block'; // Muestra el producto
+                    console.log(`Mostrando producto: ${productName}`); // Log para mostrar
+                } else {
+                    card.style.display = 'none'; // Oculta el producto
+                    console.log(`Ocultando producto: ${productName}`); // Log para ocultar
+                }
+            });
+
+            if (searchTerm) {
+                console.log(`Filtrado completado para: "${searchTerm}" en index.html`);
+            } else {
+                console.log('Campo de búsqueda vacío. Mostrando todos los productos en index.html.');
+            }
+
+          });
+
+           // Opcional: Filtrar mientras se escribe (live search)
+           // Comentado para mantener el enfoque en el botón de submit si así se prefiere,
+           // pero puedes descomentar si quieres que filtre al escribir.
+          /*
+          searchInput.addEventListener('input', () => {
+              const searchTerm = searchInput.value.trim().toLowerCase();
+                console.log(`Filtrando al escribir: "${searchTerm}"`); // Log para verificar al escribir
+
+              productCards.forEach(card => {
+                  const productName = card.querySelector('h3 a').textContent.toLowerCase();
+                  const productDescriptionElement = card.querySelector('.description');
+                  const productDescription = productDescriptionElement ? productDescriptionElement.textContent.toLowerCase() : '';
+                    const productCategory = card.dataset.category ? card.dataset.category.toLowerCase() : '';
+
+
+                  if (productName.includes(searchTerm) || productDescription.includes(searchTerm) || productCategory.includes(searchTerm) || searchTerm === '') {
+                      card.style.display = 'block';
+                       // console.log(`Mostrando producto al escribir: ${productName}`);
+                  } else {
+                      card.style.display = 'none';
+                       // console.log(`Ocultando producto al escribir: ${productName}`);
+                  }
+              });
+                if (searchTerm) {
+                    console.log(`Live filtering completed for: "${searchTerm}"`);
+                } else {
+                    console.log('Live filtering: Showing all products.');
+                }
+          });
+            */
+
+
+        } else {
+          console.warn('No se encontraron elementos necesarios para la funcionalidad de búsqueda (search-form, search-input o .card-product).');
+        }
+
+
+        // --- Funcionalidad del Carrito MEJORADA ---
+        const cartIconButton = document.getElementById('cart-icon-button');
+        const cartCountElement = document.getElementById('cart-count-number');
+        const addToCartButtons = document.querySelectorAll('.add-cart'); // Selecciona TODOS los botones de añadir
+        const cartSidebar = document.querySelector('.cart-sidebar');
+        const closeCartButton = document.querySelector('.close-cart');
+        const cartItemsList = document.querySelector('.cart-items-list');
+        const cartTotalElement = document.getElementById('cart-total-price');
+        const cartOverlay = document.querySelector('.cart-overlay');
+        const emptyCartMessage = document.querySelector('.empty-cart-message');
+
+
+        // Usaremos un array para almacenar los productos en el carrito
+        let cartItems = [];
+
+        // Función para guardar el carrito en localStorage (para que no se pierda al recargar)
+        const saveCart = () => {
+            localStorage.setItem('cartItems', JSON.stringify(cartItems));
+        };
+
+        // Función para cargar el carrito desde localStorage
+        const loadCart = () => {
+            const savedCart = localStorage.getItem('cartItems');
+            if (savedCart) {
+                cartItems = JSON.parse(savedCart);
+            }
+        };
+
+
+        // Función para actualizar la visualización del contador y guardar el carrito
+        const updateCartCount = () => {
+            if (cartCountElement) {
+                const totalItems = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+                cartCountElement.textContent = totalItems;
+            } else {
+                console.warn('Elemento contador del carrito no encontrado.');
+            }
+            saveCart(); // Guardar después de cada actualización
+        };
+
+        // Función para calcular y mostrar el total
+        const updateCartTotal = () => {
+            let total = cartItems.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            if (cartTotalElement) {
+                cartTotalElement.textContent = `$${total.toFixed(2)}`;
+            } else {
+                console.warn('Elemento total del carrito no encontrado.');
+            }
+        };
+
+
+        // Función para renderizar los items en la barra lateral del carrito
+        const renderCart = () => {
+            if (!cartItemsList) {
+                console.warn('Elemento cartItemsList no encontrado.');
+                return;
+            }
+
+            // Limpiar la lista actual
+            cartItemsList.innerHTML = '';
+
+            if (cartItems.length === 0) {
+                if (emptyCartMessage) emptyCartMessage.style.display = 'block';
+                 updateCartTotal(); // Asegurarse de que el total sea 0.00
+                return;
+            } else {
+                if (emptyCartMessage) emptyCartMessage.style.display = 'none';
+            }
+
+
+            // Renderizar cada item
+            cartItems.forEach(item => {
+                const itemElement = document.createElement('div');
+                itemElement.classList.add('cart-item');
+                itemElement.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}">
+                    <div class="item-details">
+                        <span class="item-name">${item.name}</span>
+                        <span class="item-price">$${item.price.toFixed(2)}</span>
+                        <div class="item-quantity-control">
+                            <button class="decrease-quantity" data-id="${item.id}">-</button>
+                            <span class="item-quantity">${item.quantity}</span>
+                            <button class="increase-quantity" data-id="${item.id}">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item" data-id="${item.id}" aria-label="Eliminar ${item.name} del carrito">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                `;
+                cartItemsList.appendChild(itemElement);
+            });
+
+            // Actualizar el total del carrito
+            updateCartTotal();
+             // Re-adjuntar listeners a los nuevos botones de cantidad/eliminar
+            attachCartItemListeners();
+        };
+
+        // Función para añadir un producto al carrito
+        const addProductToCart = (product) => {
+            const existingItemIndex = cartItems.findIndex(item => item.id === product.id);
+
+            if (existingItemIndex > -1) {
+                // Si el producto ya está en el carrito, incrementa la cantidad
+                cartItems[existingItemIndex].quantity++;
+            } else {
+                // Si no, añádelo con cantidad 1
+                cartItems.push({ ...product, quantity: 1 });
+            }
+
+            updateCartCount(); // Actualiza el contador visual y guarda en localStorage
+            renderCart(); // Actualiza la visualización de la barra lateral del carrito
+             alert(`"${product.name}" añadido al carrito.`); // Feedback al usuario
+        };
+
+         // Función para gestionar la cantidad de un item
+        const handleQuantityChange = (id, change) => {
+            const itemIndex = cartItems.findIndex(item => item.id === id);
+            if (itemIndex > -1) {
+                cartItems[itemIndex].quantity += change;
+
+                if (cartItems[itemIndex].quantity <= 0) {
+                    // Si la cantidad es 0 o menos, eliminar el item
+                    cartItems.splice(itemIndex, 1);
+                }
+                 updateCartCount(); // Actualiza el contador y guarda
+                 renderCart(); // Re-renderiza el carrito
+            }
+        };
+
+         // Función para eliminar un item del carrito
+        const removeCartItem = (id) => {
+            cartItems = cartItems.filter(item => item.id !== id);
+             updateCartCount(); // Actualiza el contador y guarda
+             renderCart(); // Re-renderiza el carrito
+        };
+
+
+        // Adjuntar listeners a los botones dentro de la lista del carrito
+        const attachCartItemListeners = () => {
+            cartItemsList.querySelectorAll('.decrease-quantity').forEach(button => {
+                button.removeEventListener('click', handleDecreaseQuantity); // Evitar duplicados
+                button.addEventListener('click', handleDecreaseQuantity);
+            });
+            cartItemsList.querySelectorAll('.increase-quantity').forEach(button => {
+                 button.removeEventListener('click', handleIncreaseQuantity); // Evitar duplicados
+                button.addEventListener('click', handleIncreaseQuantity);
+            });
+            cartItemsList.querySelectorAll('.remove-item').forEach(button => {
+                 button.removeEventListener('click', handleRemoveItem); // Evitar duplicados
+                button.addEventListener('click', handleRemoveItem);
+            });
+        };
+
+        // Handlers de eventos delegados (para botones dentro de items del carrito)
+        const handleDecreaseQuantity = (event) => {
+            const id = event.target.closest('.decrease-quantity').dataset.id;
+            handleQuantityChange(id, -1);
+        };
+        const handleIncreaseQuantity = (event) => {
+            const id = event.target.closest('.increase-quantity').dataset.id;
+            handleQuantityChange(id, 1);
+        };
+        const handleRemoveItem = (event) => {
+            const id = event.target.closest('.remove-item').dataset.id;
+            removeCartItem(id);
+        };
+
+
+        // Añadir evento a cada botón "Añadir al carrito" (ahora incluye el botón en la modal)
+        if (addToCartButtons.length > 0) {
+          addToCartButtons.forEach(button => {
+            button.addEventListener('click', (event) => {
+                 const productElement = event.target.closest('.card-product') || event.target.closest('.quick-view-details'); // Permite añadir desde la card o la modal
+                if (!productElement) {
+                    console.error("No se pudo encontrar el elemento padre del producto.");
+                    return;
+                }
+
+                const product = {
+                     id: button.dataset.id || productElement.dataset.id || productElement.querySelector('h3 a, .quick-view-name').textContent.trim().toLowerCase().replace(/\s+/g, '-'), // Usar data-id o generar uno
+                    name: button.dataset.name || productElement.querySelector('h3 a, .quick-view-name').textContent.trim(),
+                    price: parseFloat(button.dataset.price) || parseFloat(productElement.querySelector('.price, .quick-view-price').textContent.replace('$', '').trim()),
+                    image: button.dataset.image || productElement.querySelector('.container-img img, .quick-view-image img').src,
+                     // Puedes añadir más datos aquí (ej. originalPrice, discount)
+                };
+                addProductToCart(product);
+                 // Opcional: cerrar la modal de vista rápida si se añadió desde ahí
+                if (productElement.classList.contains('quick-view-details')) {
+                    closeQuickViewModal();
+                }
+            });
+          });
+        } else {
+          console.warn('No se encontraron botones para añadir al carrito.');
+        }
+
+        // Añadir evento al icono principal del carrito para abrir/cerrar la barra lateral
+        if (cartIconButton && cartSidebar && cartOverlay) {
+            const toggleCart = () => {
+                cartSidebar.classList.toggle('open'); // Clase para abrir/cerrar
+                cartOverlay.classList.toggle('visible'); // Clase para mostrar/ocultar overlay
+                 // Cuando se abre el carrito, renderizar el contenido actual
+                if(cartSidebar.classList.contains('open')) {
+                    renderCart();
+                     // Asegurarse de que la modal de vista rápida esté cerrada
+                    closeQuickViewModal();
+                }
+            };
+
+            cartIconButton.addEventListener('click', (event) => {
+                event.preventDefault(); // Evita seguir el enlace '#'
+                toggleCart();
+            });
+
+            // Evento para cerrar el carrito con el botón de cerrar
+            if (closeCartButton) {
+                closeCartButton.addEventListener('click', () => {
+                    toggleCart();
+                });
+            }
+             // Evento para cerrar el carrito haciendo clic en el overlay
+            cartOverlay.addEventListener('click', () => {
+                if(cartSidebar.classList.contains('open')) {
+                    toggleCart();
+                }
+            });
+
+            // Opcional: Cerrar el carrito con la tecla ESC
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && cartSidebar.classList.contains('open')) {
+                    toggleCart();
+                }
+            });
+
+        } else {
+          console.warn('Elementos del carrito no encontrados (icono, barra lateral o overlay).');
+        }
+
+
+        // --- Funcionalidad Menú Móvil ---
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.menu');
+         const navbar = document.querySelector('.container-navbar .navbar'); // Selecciona la navbar para el evento de cierre
+
+        if (menuToggle && menu && navbar) {
+          menuToggle.addEventListener('click', () => {
+            menu.classList.toggle('active'); // Añade o quita la clase 'active'
+
+            // Cambia el aria-label del botón para accesibilidad
+            const isExpanded = menu.classList.contains('active');
+            menuToggle.setAttribute('aria-expanded', isExpanded);
+            menuToggle.setAttribute('aria-label', isExpanded ? 'Cerrar menú' : 'Abrir menú');
+             // Asegurarse de que el carrito y la modal estén cerrados al abrir el menú
+            if(menu.classList.contains('active')) {
+                if(cartSidebar && cartSidebar.classList.contains('open')) {
+                    cartSidebar.classList.remove('open');
+                    cartOverlay.classList.remove('visible');
+                }
+                closeQuickViewModal();
+            }
+          });
+           // Opcional: cerrar menú si se hace clic fuera o en un enlace
+            document.addEventListener('click', (event) => {
+                // Cierra si se hace clic fuera de la navbar y el menú está activo
+                if (!navbar.contains(event.target) && menu.classList.contains('active')) {
+                    menu.classList.remove('active');
+                    menuToggle.setAttribute('aria-expanded', false);
+                    menuToggle.setAttribute('aria-label', 'Abrir menú');
+                }
+            });
+            menu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (menu.classList.contains('active')) {
+                        menu.classList.remove('active');
+                          menuToggle.setAttribute('aria-expanded', false);
+                        menuToggle.setAttribute('aria-label', 'Abrir menú');
+                    }
+                });
+            });
+
+        } else {
+          console.warn('Elementos para menú móvil no encontrados.');
+        }
+
+        // --- (Opcional) Funcionalidad Newsletter ---
+        const newsletterForm = document.getElementById('newsletter-form');
+        const newsletterEmail = document.getElementById('newsletter-email');
+
+        // Este formulario requiere funcionalidad de backend para enviar emails.
+        // La funcionalidad actual solo simula el envío con una alerta.
+        if (newsletterForm && newsletterEmail) {
+          newsletterForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const email = newsletterEmail.value.trim();
+            if (email) {
+              alert(`Gracias por suscribirte con el correo: ${email}`);
+              console.log(`Suscripción a newsletter: ${email}`);
+              newsletterEmail.value = ''; // Limpiar campo
+              // Aquí enviarías el email a tu backend.
+            } else {
+              alert('Por favor, ingresa un correo electrónico válido.');
+            }
+          });
+        }
+
+         // --- Funcionalidad de Botones de Acción en Producto: Vista Rápida, Deseos, Comparar ---
+
+         // Vista Rápida Modal Elements
+        const quickViewModal = document.querySelector('.quick-view-modal');
+        const quickViewOverlay = document.querySelector('.quick-view-overlay');
+        const closeQuickViewButton = document.querySelector('.close-quick-view');
+        const quickViewImage = document.querySelector('.quick-view-image img');
+        const quickViewName = document.querySelector('.quick-view-name');
+        const quickViewPrice = document.querySelector('.quick-view-price');
+        const quickViewDescription = document.querySelector('.quick-view-description');
+        const quickViewStars = document.querySelector('.quick-view-stars');
+         const addCartQuickViewButton = document.querySelector('.add-cart-quick-view'); // Botón añadir al carrito en la modal
+
+
+         // Funciones para abrir y cerrar la modal de vista rápida
+        const openQuickViewModal = (productData) => {
+            if (quickViewModal && quickViewOverlay && quickViewImage && quickViewName && quickViewPrice && quickViewDescription && quickViewStars && addCartQuickViewButton) {
+                // Llenar la modal con los datos del producto
+                quickViewImage.src = productData.image;
+                quickViewImage.alt = productData.name;
+                quickViewName.textContent = productData.name;
+                quickViewPrice.textContent = `$${productData.price.toFixed(2)}`;
+                quickViewDescription.textContent = productData.description || 'Sin descripción.'; // Usa descripción si existe
+                // Puedes añadir lógica para mostrar las estrellas correctas aquí
+                quickViewStars.setAttribute('aria-label', `Calificación: ${productData.rating || 'N/A'} de 5 estrellas`); // Asume que productData tiene un rating
+
+                 // Pasar datos al botón de añadir al carrito de la modal
+                addCartQuickViewButton.dataset.id = productData.id;
+                addCartQuickViewButton.dataset.name = productData.name;
+                addCartQuickViewButton.dataset.price = productData.price;
+                addCartQuickViewButton.dataset.image = productData.image;
+
+
+                quickViewModal.classList.add('open');
+                quickViewOverlay.classList.add('visible');
+                 // Asegurarse de que el carrito esté cerrado al abrir la modal
+                if(cartSidebar && cartSidebar.classList.contains('open')) {
+                    cartSidebar.classList.remove('open');
+                    cartOverlay.classList.remove('visible');
+                }
+
+            } else {
+                console.warn("Elementos de la modal de vista rápida no encontrados.");
+            }
+        };
+
+        const closeQuickViewModal = () => {
+            if (quickViewModal && quickViewOverlay) {
+                quickViewModal.classList.remove('open');
+                quickViewOverlay.classList.remove('visible');
+            }
+        };
+
+         // Event Listeners para los botones de acción en cada producto
+        document.querySelectorAll('.button-group button').forEach(button => {
+            button.addEventListener('click', (event) => {
+                const action = button.getAttribute('aria-label');
+                const cardProductElement = event.target.closest('.card-product');
+                 if (!cardProductElement) return; // Salir si no se encuentra el producto padre
+
+                 const productId = cardProductElement.dataset.id; // Obtener el ID del producto
+
+                 // Recopilar datos del producto para la modal o localStorage
+                const productData = {
+                    id: productId,
+                    name: cardProductElement.querySelector('h3 a').textContent.trim(),
+                    price: parseFloat(cardProductElement.querySelector('.price').textContent.replace('$', '').trim()),
+                    image: cardProductElement.querySelector('.container-img img').src,
+                    description: cardProductElement.querySelector('.description') ? cardProductElement.querySelector('.description').textContent.trim() : '',
+                    rating: cardProductElement.querySelector('.stars') ? cardProductElement.querySelector('.stars').getAttribute('aria-label').replace('Calificación: ', '').replace(' de 5 estrellas', '').trim() : 'N/A',
+                     // Puedes añadir más datos relevantes aquí
+                };
+
+
+                if (action === 'Vista rápida') {
+                    openQuickViewModal(productData);
+                    console.log(`Abrir vista rápida para "${productData.name}"`);
+                } else if (action === 'Añadir a la lista de deseos') {
+                    addToWishlist(productId);
+                    console.log(`"${productData.name}" añadido/eliminado de la lista de deseos.`);
+                } else if (action === 'Comparar producto') {
+                    addToCompare(productId);
+                    console.log(`"${productData.name}" añadido/eliminado de la lista de comparar.`);
+                } else {
+                    alert(`Acción: "${action}" en "${productData.name}"`);
+                    console.log(`Acción "${action}" clickeada para "${productData.name}"`);
+                }
+            });
+        });
+
+        // Event Listeners para cerrar la modal de vista rápida
+        if (closeQuickViewButton) {
+            closeQuickViewButton.addEventListener('click', closeQuickViewModal);
+        }
+        if (quickViewOverlay) {
+            quickViewOverlay.addEventListener('click', closeQuickViewModal);
+        }
+         // Cerrar con tecla ESC
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && quickViewModal && quickViewModal.classList.contains('open')) {
+                closeQuickViewModal();
+            }
+        });
+
+
+        // Funcionalidad básica de Lista de Deseos con localStorage
+        const getWishlist = () => {
+            const wishlist = localStorage.getItem('wishlist');
+            return wishlist ? JSON.parse(wishlist) : [];
+        };
+
+        const saveWishlist = (wishlist) => {
+            localStorage.setItem('wishlist', JSON.stringify(wishlist));
+        };
+
+        const addToWishlist = (productId) => {
+            let wishlist = getWishlist();
+            const index = wishlist.indexOf(productId);
+
+            if (index > -1) {
+                // Si ya está, lo quitamos (toggle)
+                wishlist.splice(index, 1);
+                alert("Producto eliminado de la lista de deseos.");
+            } else {
+                // Si no está, lo añadimos
+                wishlist.push(productId);
+                alert("Producto añadido a la lista de deseos.");
+            }
+            saveWishlist(wishlist);
+            console.log("Lista de deseos actual:", wishlist);
+             // Podrías actualizar un icono o contador de deseos aquí
+        };
+
+         // Funcionalidad básica de Comparar con localStorage
+        const getCompareList = () => {
+            const compareList = localStorage.getItem('compareList');
+            return compareList ? JSON.parse(compareList) : [];
+        };
+
+        const saveCompareList = (compareList) => {
+            localStorage.setItem('compareList', JSON.stringify(compareList));
+        };
+
+        const addToCompare = (productId) => {
+            let compareList = getCompareList();
+              const index = compareList.indexOf(productId);
+
+            if (index > -1) {
+                 // Si ya está, lo quitamos (toggle)
+                compareList.splice(index, 1);
+                alert("Producto eliminado de la lista de comparar.");
+            } else {
+                  if (compareList.length < 4) { // Ejemplo: limitar a 4 productos a comparar
+                    compareList.push(productId);
+                    alert("Producto añadido a la lista de comparar.");
+                } else {
+                    alert("Ya tienes el máximo de productos para comparar (4).");
+                }
+          }
+            saveCompareList(compareList);
+            console.log("Lista de comparar actual:", compareList);
+              // Podrías actualizar un icono o contador de comparar aquí
+        };
+
+
+        // --- Funcionalidad de Enlaces de Categoría y Blog ---
+        // Los enlaces de categoría ahora apuntan a la nueva página de variedad.
+        // Los enlaces de blog aún apuntan a href="#".
+        // Para que funcionen realmente, necesitarías páginas separadas para cada blog post.
+
+        document.querySelectorAll('.card-blog .btn-read-more').forEach(link => {
+            link.addEventListener('click', (event) => {
+                 event.preventDefault(); // Evita que el navegador intente ir a "#"
+                alert("Leer más (funcionalidad de blog no implementada completamente).");
+                 // Aquí redirigirías a la página del blog post real.
+            });
+        });
+
+
+        // --- Cargar el carrito al iniciar la página ---
+        loadCart();
+        updateCartCount(); // Actualiza el contador al cargar
+        renderCart();
+
+
+      }); // Fin de DOMContentLoaded
+    </script>
+  </body>
+</html>

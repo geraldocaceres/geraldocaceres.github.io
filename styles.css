@@ -1,0 +1,2085 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+	--primary-color: #c7a17a;
+	--background-color: #f9f5f0;
+	--dark-color: #151515;
+	--light-gray-color: #777;
+	--white-color: #fff;
+	--border-color: #e2e2e2;
+	--border-color-alt: #d2b495;
+}
+
+html {
+	font-size: 62.5%; /* 1 rem = 10px */
+	font-family: 'Poppins', sans-serif;
+	scroll-behavior: smooth; /* Opcional: desplazamiento suave */
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+    color: var(--dark-color);
+    background-color: var(--background-color); /* Aplicado a body */
+    overflow-x: hidden; /* Evita scroll horizontal en ciertas transiciones */
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit; /* Hereda color por defecto */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Evita espacio extra debajo */
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+}
+
+/* ********************************** */
+/* UTILIDADES             */
+/* ********************************** */
+.container {
+	max-width: 120rem;
+	margin: 0 auto;
+    padding-left: 1.5rem; /* Añade padding lateral */
+    padding-right: 1.5rem; /* Añade padding lateral */
+}
+
+.heading-1,
+h1.logo a { /* Selector más específico para el logo h1 */
+    color: var(--dark-color);
+	font-weight: 500;
+	font-size: 3rem;
+}
+
+h2.heading-1 { /* Para los títulos de sección ahora h2 */
+    text-align: center;
+    font-weight: 500;
+    font-size: 2.8rem; /* Ligeramente menor que H1 */
+    margin-bottom: 3rem; /* Espacio debajo del título */
+}
+
+/* Clase para ocultar visualmente pero mantener para accesibilidad */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ********************************** */
+/* HEADER               */
+/* ********************************** */
+.container-hero {
+	background-color: var(--background-color);
+    border-bottom: 1px solid var(--border-color); /* Línea sutil */
+    position: relative; /* Necesario para el overlay del carrito */
+    z-index: 10; /* Asegura que el header esté por encima del overlay */
+}
+
+.hero {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-top: 2rem;
+	padding-bottom: 2rem;
+}
+
+.customer-support {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem; /* Reducido gap */
+}
+
+.customer-support i {
+	font-size: 3rem; /* Reducido tamaño */
+    color: var(--primary-color);
+}
+
+.content-customer-support {
+	display: flex;
+	flex-direction: column;
+    font-size: 1.4rem; /* Tamaño base */
+}
+.content-customer-support .text {
+    color: var(--light-gray-color);
+}
+.content-customer-support .number {
+    font-weight: 600;
+}
+
+.container-logo {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+}
+
+.container-logo i {
+	font-size: 2.8rem; /* Reducido tamaño */
+    color: var(--primary-color);
+}
+
+.container-logo h1 a {
+	text-transform: uppercase;
+	letter-spacing: -1px;
+}
+
+/* SECCIÓN DEL USUARIO Y CARRITO */
+.container-user {
+	display: flex;
+    align-items: center; /* Alinea iconos y texto */
+	gap: 2rem; /* Aumentado gap */
+    /* Añadido para posicionar elementos internos si se necesitara un dropdown */
+    position: relative;
+    z-index: 20; /* Asegura que el icono del carrito esté sobre la barra lateral si está abierta */
+}
+
+.container-user .link-user,
+.container-user .link-cart {
+    display: flex; /* Para alinear icono y texto del carrito */
+    align-items: center;
+    gap: 1rem;
+    color: var(--dark-color); /* Color consistente */
+    transition: color 0.3s ease;
+}
+
+.container-user .link-user:hover,
+.container-user .link-cart:hover {
+    color: var(--primary-color);
+}
+
+.container-user .fa-user,
+.container-user .fa-basket-shopping {
+	font-size: 2.8rem; /* Reducido tamaño */
+	color: var(--primary-color);
+}
+
+/* Separador visual (opcional) */
+.container-user .link-user {
+	padding-right: 2rem;
+	border-right: 1px solid var(--border-color);
+}
+
+.content-shopping-cart {
+	display: flex;
+	flex-direction: column;
+    font-size: 1.4rem;
+}
+.content-shopping-cart .text {
+    color: var(--light-gray-color);
+}
+.content-shopping-cart .number {
+    font-weight: 600;
+}
+
+/* Estilo básico para el número de items en el carrito */
+#cart-count-number {
+    display: inline-block; /* Asegura que se muestre correctamente */
+    min-width: 1.5rem; /* Espacio mínimo para el número */
+    text-align: center;
+}
+
+
+/* ************* NAVBAR ************* */
+.container-navbar {
+	background-color: var(--primary-color);
+    position: relative; /* Necesario para el menú desplegable en móvil */
+    z-index: 10; /* Asegura que la navbar esté por encima del contenido principal */
+}
+
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1.5rem 1.5rem; /* Padding ajustado */
+    min-height: 6rem; /* Altura mínima */
+}
+
+.navbar .menu-toggle { /* Botón hamburguesa */
+	display: none; /* Oculto por defecto */
+    font-size: 2.5rem;
+    color: var(--white-color);
+}
+
+.menu {
+	display: flex;
+	gap: 2.5rem; /* Aumentado gap */
+}
+
+.menu li {
+	list-style: none;
+}
+
+.menu a {
+	font-size: 1.4rem; /* Aumentado tamaño */
+	color: var(--dark-color);
+	font-weight: 600;
+	text-transform: uppercase;
+	position: relative;
+    padding-bottom: 0.5rem; /* Espacio para la línea */
+    transition: color 0.3s ease;
+}
+
+/* Efecto línea inferior */
+.menu a::after {
+	content: '';
+	width: 0; /* Inicia sin ancho */
+	height: 2px; /* Grosor línea */
+	background-color: var(--white-color);
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+	width: 100%; /* Ancho completo al hacer hover */
+}
+
+.menu a:hover {
+	color: var(--white-color);
+}
+
+/* SECCIÓN DEL FORMULARIO DE BÚSQUEDA */
+.search-form {
+	position: relative;
+	display: flex;
+	align-items: center;
+	border: 1px solid var(--white-color); /* Borde más sutil */
+	border-radius: 2rem;
+	background-color: var(--white-color);
+	height: 4rem; /* Reducida altura */
+	overflow: hidden;
+}
+
+.search-form input[type="search"] { /* Más específico */
+	outline: none;
+	font-family: inherit;
+	border: none;
+	width: 20rem; /* Ancho inicial */
+	font-size: 1.4rem;
+	padding: 0 1.5rem; /* Padding ajustado */
+	color: var(--light-gray-color);
+    transition: width 0.3s ease; /* Transición para focus */
+}
+
+.search-form input[type="search"]:focus {
+    width: 25rem; /* Expande al enfocar */
+}
+
+.search-form input::-webkit-search-cancel-button {
+	appearance: none;
+}
+
+.search-form .btn-search {
+	border: none;
+	background-color: var(--primary-color);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+	padding: 0 1.2rem; /* Padding ajustado */
+    transition: background-color 0.3s ease;
+}
+
+.search-form .btn-search:hover {
+    background-color: var(--dark-color);
+}
+
+.btn-search i {
+	font-size: 1.8rem; /* Tamaño ajustado */
+	color: var(--white-color);
+}
+
+
+/* ********************************** */
+/* BANNER               */
+/* ********************************** */
+.banner {
+	background-image: linear-gradient(90deg, #000000c0, #00000010), url('img/banner.jpg'); /* Degradado ajustado */
+	min-height: 50rem; /* Altura mínima */
+	background-size: cover;
+	background-position: center;
+    display: flex; /* Centrar contenido verticalmente */
+    align-items: center; /* Centrar contenido verticalmente */
+}
+
+.content-banner {
+	max-width: 90rem;
+	margin: 0 auto;
+	padding: 4rem 1.5rem; /* Padding ajustado */
+    color: var(--white-color); /* Color base blanco */
+}
+
+.content-banner p {
+	color: var(--primary-color);
+	font-size: 1.4rem; /* Tamaño ajustado */
+	margin-bottom: 1rem;
+	font-weight: 500;
+    text-transform: uppercase; /* Mayúsculas */
+    letter-spacing: 1px; /* Espaciado */
+}
+
+.content-banner h2 {
+	font-size: 4.5rem; /* Tamaño más grande */
+	font-weight: 600; /* Más peso */
+	line-height: 1.1;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); /* Sombra de texto */
+}
+
+.content-banner a {
+	margin-top: 3rem; /* Más espacio */
+	color: var(--white-color);
+	background-color: var(--primary-color);
+	display: inline-block;
+	padding: 1.2rem 3.5rem; /* Más padding */
+	text-transform: uppercase;
+	border-radius: 3rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.content-banner a:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-3px); /* Efecto levantar */
+}
+
+/* ********************************** */
+/* MAIN CONTENT            */
+/* ********************************** */
+.main-content {
+	padding-top: 4rem; /* Espacio superior */
+    padding-bottom: 4rem; /* Espacio inferior */
+    position: relative; /* Necesario para el overlay del carrito y modal */
+    z-index: 1; /* Por debajo del header y elementos fijos */
+}
+
+/* ********************************** */
+/* FEATURES              */
+/* ********************************** */
+.container-features {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); /* Auto-ajuste */
+	gap: 3rem;
+	padding-bottom: 4rem; /* Espacio después */
+    border-bottom: 1px solid var(--border-color); /* Separador */
+    margin-bottom: 4rem; /* Espacio antes de siguiente sección */
+}
+
+.card-feature {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem; /* Reducido gap */
+	background-color: var(--white-color);
+	border-radius: 1rem;
+	padding: 2rem; /* Padding interno */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Sombra sutil */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.card-feature i {
+	font-size: 3rem; /* Tamaño icono */
+	color: var(--primary-color);
+    flex-shrink: 0; /* Evita que el icono se encoja */
+}
+
+.feature-content span {
+	font-weight: 600; /* Más peso */
+	font-size: 1.5rem; /* Tamaño ajustado */
+	color: var(--dark-color);
+    margin-bottom: 0.3rem; /* Espacio pequeño */
+    display: block; /* Asegura espacio */
+}
+
+.feature-content p {
+	color: var(--light-gray-color);
+	font-weight: 400; /* Menos peso */
+    font-size: 1.4rem; /* Tamaño ajustado */
+    line-height: 1.4;
+}
+
+/* ********************************** */
+/* CATEGORIES             */
+/* ********************************** */
+
+.top-categories {
+	margin-bottom: 5rem; /* Más espacio inferior */
+}
+
+.container-categories {
+	display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+	gap: 3rem;
+}
+
+.card-category {
+	height: 25rem; /* Más altura */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	border-radius: 1.5rem; /* Bordes más redondeados */
+	gap: 1.5rem; /* Menos gap */
+    position: relative; /* Para overlay */
+    overflow: hidden; /* Para overlay */
+    color: var(--white-color);
+    text-align: center;
+    padding: 2rem;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.4s ease;
+}
+
+.card-category::before { /* Overlay oscuro */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); /* Overlay semitransparente */
+    z-index: 1;
+    transition: background-color 0.4s ease;
+}
+
+.card-category:hover {
+    transform: scale(1.03); /* Efecto zoom suave */
+}
+
+.card-category:hover::before {
+    background-color: rgba(0,0,0,0.7); /* Más oscuro al hacer hover */
+}
+
+/* Imágenes de fondo */
+.category-moca { background-image: url('img/moca-category.jpg'); }
+.category-capuchino { background-image: url('img/capuchino-category.jpg'); }
+.category-expreso { background-image: url('img/expreso-category.jpg'); }
+
+.card-category p,
+.card-category a {
+    position: relative; /* Para estar sobre el overlay */
+    z-index: 2;
+}
+
+.card-category p {
+	font-size: 2.8rem; /* Tamaño ajustado */
+	text-transform: capitalize;
+    font-weight: 600;
+    margin-bottom: 1rem; /* Espacio para la línea */
+}
+
+.card-category p::after { /* Línea decorativa */
+	content: '';
+	width: 3rem;
+	height: 3px;
+	background-color: var(--primary-color); /* Color primario */
+	position: absolute;
+	bottom: -1rem;
+	left: 50%;
+	transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.card-category:hover p::after {
+    width: 5rem; /* Línea se alarga */
+}
+
+.card-category .category-link { /* Enlace 'Ver más' */
+	font-size: 1.4rem;
+    font-weight: 500;
+	color: var(--white-color);
+    background-color: var(--primary-color);
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+	transition: background-color 0.3s ease, color 0.3s ease;
+    text-transform: uppercase;
+}
+
+.card-category .category-link:hover {
+	background-color: var(--white-color);
+    color: var(--dark-color);
+}
+
+/* ********************************** */
+/* TOP PRODUCTS            */
+/* ********************************** */
+.top-products, .specials, .babbuny-products, .variety-products-section, .babbuny-video { /* Estilos comunes, añadida la nueva clase */
+	margin-bottom: 5rem;
+}
+
+.container-options {
+	display: flex;
+    flex-wrap: wrap; /* Para pantallas pequeñas */
+	justify-content: center;
+	gap: 1.5rem; /* Gap ajustado */
+	margin-bottom: 3rem; /* Espacio inferior */
+}
+
+.container-options span {
+	color: var(--light-gray-color);
+	background-color: var(--white-color);
+	padding: 0.8rem 2.5rem; /* Padding ajustado */
+	font-size: 1.4rem;
+	text-transform: capitalize;
+	border-radius: 2rem;
+	cursor: pointer;
+    border: 1px solid var(--border-color); /* Borde sutil */
+    transition: background-color 0.3s ease, color 0.3s ease;
+     user-select: none; /* Evita que se seleccione el texto al hacer doble clic */
+}
+
+.container-options span:hover,
+.container-options span.active {
+	background-color: var(--primary-color);
+	color: var(--white-color);
+    border-color: var(--primary-color);
+}
+/* Estilo específico para el hover cuando NO está activo (para diferenciarlos) */
+.container-options span:not(.active):hover {
+     color: var(--dark-color); /* Cambia solo el color del texto */
+     border-color: var(--dark-color); /* Opcional: cambia el color del borde */
+     /* background-color: var(--background-color); // Opcional: un fondo más claro */
+}
+
+
+/* Products Grid */
+.container-products {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr)); /* Columnas responsivas */
+	gap: 3rem;
+}
+
+/* Product Card Base Styles */
+.card-product {
+	background-color: var(--white-color);
+	padding: 1.5rem; /* Padding reducido */
+	border-radius: 1rem; /* Bordes más redondeados */
+	cursor: pointer;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-align: center; /* Centrar contenido */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative; /* Para elementos absolutos */
+    overflow: hidden; /* Para elementos que salen */
+    display: flex; /* Para estructura interna */
+    flex-direction: column; /* Apilar imagen y contenido */
+}
+
+.card-product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.container-img {
+	position: relative;
+    margin-bottom: 1.5rem; /* Espacio después de la imagen */
+}
+
+.container-img img {
+	width: 100%;
+    aspect-ratio: 1 / 1; /* Asegura proporción cuadrada */
+    object-fit: cover; /* Cubre el espacio sin distorsión */
+    border-radius: 0.5rem; /* Bordes redondeados suaves */
+}
+
+.container-img .discount {
+	position: absolute;
+    top: 1rem;
+	left: 1rem;
+	background-color: var(--primary-color);
+	color: var(--white-color);
+	padding: 0.3rem 1rem; /* Padding ajustado */
+	border-radius: 1rem;
+	font-size: 1.2rem;
+    font-weight: 600;
+    z-index: 2; /* Sobre otros elementos */
+    transition: background-color 0.3s ease;
+}
+
+.card-product:hover .discount {
+	background-color: var(--dark-color);
+}
+
+/* Action Buttons on Hover */
+.button-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.8rem; /* Gap reducido */
+	position: absolute;
+	top: 1rem;
+	right: 1rem; /* Posicionado a la derecha */
+    opacity: 0; /* Oculto por defecto */
+    transform: translateX(10px); /* Desplazado */
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 2;
+}
+
+.card-product:hover .button-group {
+	opacity: 1; /* Visible al hacer hover */
+    transform: translateX(0); /* Vuelve a su posición */
+}
+
+.button-group button { /* Estilo botones de acción */
+	border: 1px solid var(--border-color-alt);
+	background-color: var(--white-color);
+	width: 3.5rem; /* Tamaño fijo */
+    height: 3.5rem; /* Tamaño fijo */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	transition: all 0.4s ease;
+}
+
+.button-group button:hover {
+	background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.button-group button i {
+	font-size: 1.5rem;
+	color: var(--primary-color);
+    transition: color 0.4s ease;
+}
+
+.button-group button:hover i {
+	color: var(--white-color);
+}
+
+/* Product Content */
+.content-card-product {
+    flex-grow: 1; /* Ocupa espacio restante */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrar elementos */
+    /* justify-content: space-between;  Distribuir espacio - desactivado para que descripciones largas no fuercen */
+}
+
+.stars {
+    margin-bottom: 0.8rem; /* Espacio después de estrellas */
+}
+
+.stars i {
+	font-size: 1.3rem;
+	color: var(--primary-color);
+}
+.stars .fa-regular { /* Estrella vacía */
+    color: var(--border-color-alt);
+}
+
+.content-card-product h3 {
+	font-weight: 600; /* Más peso */
+	font-size: 1.6rem;
+    margin-bottom: 0.5rem; /* Espacio después del título */
+    line-height: 1.3;
+}
+.content-card-product h3 a {
+    transition: color 0.3s ease;
+}
+.content-card-product h3 a:hover {
+	color: var(--primary-color);
+}
+
+.content-card-product .description {
+    font-size: 1.3rem; /* Tamaño ajustado */
+    color: var(--light-gray-color);
+    margin-bottom: 1.5rem; /* Espacio después de la descripción */
+    line-height: 1.5;
+    /* flex-grow: 1;  Permite que ocupe espacio si es necesario */
+    text-align: center;
+}
+
+
+.add-cart { /* Botón añadir al carrito */
+    border: 2px solid var(--primary-color);
+	width: 4rem; /* Tamaño fijo */
+    height: 4rem; /* Tamaño fijo */
+	border-radius: 50%;
+	transition: all 0.4s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    margin-top: auto; /* Empuja al final si hay espacio */
+    margin-bottom: 1rem; /* Espacio antes del precio */
+}
+
+.add-cart:hover {
+	background-color: var(--primary-color);
+}
+
+.add-cart i {
+	font-size: 1.6rem; /* Tamaño ajustado */
+	color: var(--primary-color);
+}
+
+.add-cart:hover i {
+	color: var(--white-color);
+}
+
+.content-card-product .price {
+	font-size: 1.7rem;
+	font-weight: 600;
+    color: var(--dark-color);
+    margin-top: 0; /* Quita margen extra */
+}
+
+.content-card-product .price .original-price { /* Precio original tachado */
+	font-size: 1.4rem; /* Más pequeño */
+	font-weight: 400;
+	text-decoration: line-through;
+	color: var(--light-gray-color);
+	margin-left: 0.8rem; /* Espacio */
+}
+
+/* Estilos específicos para productos Babbuny */
+.babbuny-products .card-product .description {
+    font-size: 1.4rem; /* Deja el tamaño un poco más grande aquí */
+    color: var(--light-gray-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    flex-grow: 1; /* Permite que ocupe espacio si es necesario */
+}
+
+/* El botón 'Comprar ahora' en la sección Babbuny ahora también tiene la clase add-cart */
+.babbuny-products .btn-button {
+    display: inline-block;
+	padding: 1rem 2.5rem;
+	background-color: var(--primary-color);
+	color: var(--white-color);
+	text-decoration: none;
+	border-radius: 2rem;
+	transition: background-color 0.3s ease, transform 0.3s ease;
+    font-weight: 500;
+    margin-top: auto; /* Empuja al final si hay espacio */
+}
+.babbuny-products .btn-button:hover { /* Usar btn-button para consistencia */
+	background-color: var(--dark-color);
+	transform: scale(1.05);
+}
+
+
+/* ********************************** */
+/* GALLERY              */
+/* ********************************** */
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-template-rows: repeat(2, 25rem); /* Altura ajustada */
+	gap: 1.5rem;
+	margin-bottom: 5rem;
+}
+
+.gallery img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+    border-radius: 0.5rem; /* Bordes suaves */
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.gallery img:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.gallery-img-3 { /* Imagen central grande */
+	grid-column: 2 / span 2; /* Ocupa 2 columnas */
+	grid-row: 1 / span 2; /* Ocupa 2 filas */
+}
+
+/* ********************************** */
+/* SPECIALS              */
+/* ********************************** */
+/* Ya cubierto por estilos comunes de .top-products */
+
+/* ********************************** */
+/* BABBUNY VIDEO SECTION */
+/* ********************************** */
+.babbuny-video {
+    text-align: center; /* Centrar contenido */
+}
+.babbuny-video h2.heading-1 {
+    margin-bottom: 3rem;
+}
+
+.babbuny-video .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Proporción 16:9 (altura / ancho) */
+    height: 0;
+    margin: 0 auto 2rem auto; /* Centrar y añadir espacio abajo */
+    max-width: 80rem; /* Ancho máximo del video */
+}
+
+.babbuny-video .video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem; /* Bordes redondeados */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Sombra */
+}
+
+.babbuny-video .video-description {
+    font-size: 1.4rem;
+    color: var(--light-gray-color);
+    margin-top: 1.5rem; /* Espacio arriba */
+    line-height: 1.5;
+}
+
+
+/* ********************************** */
+/* BLOGS               */
+/* ********************************** */
+.blogs {
+	margin-bottom: 5rem;
+}
+
+.container-blogs {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr)); /* Adaptable */
+	gap: 3rem;
+}
+
+.card-blog { /* Cambiado de div a article en HTML */
+	background-color: var(--white-color);
+    border-radius: 1rem;
+    overflow: hidden; /* Para bordes redondeados en imagen */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-blog:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.card-blog .container-img {
+	position: relative;
+    overflow: hidden; /* Para botones */
+}
+
+.card-blog .container-img img {
+    aspect-ratio: 16 / 10; /* Proporción imagen blog */
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card-blog:hover .container-img img {
+    transform: scale(1.05); /* Zoom suave imagen */
+}
+
+.button-group-blog { /* Enlaces sobre imagen blog */
+	position: absolute;
+	bottom: 1.5rem;
+	right: 1.5rem;
+	display: flex;
+	gap: 1rem;
+    opacity: 0; /* Oculto */
+    transform: translateY(10px); /* Desplazado */
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 2;
+}
+
+.card-blog:hover .button-group-blog {
+	opacity: 1; /* Visible */
+    transform: translateY(0); /* Posición normal */
+}
+
+.button-group-blog a { /* Estilo enlaces/iconos */
+	background-color: var(--white-color);
+	padding: 0.8rem; /* Padding ajustado */
+    width: 3.5rem;
+    height: 3.5rem;
+	border-radius: 50%;
+	transition: all 0.4s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    color: var(--primary-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.button-group-blog a i {
+	font-size: 1.4rem;
+}
+
+.button-group-blog a:hover {
+	background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.content-blog {
+    padding: 2rem; /* Padding interno */
+}
+
+.content-blog h3 {
+	font-size: 1.8rem;
+	margin-bottom: 1rem; /* Espacio reducido */
+	color: var(--dark-color);
+	font-weight: 600; /* Más peso */
+    line-height: 1.4;
+}
+
+.content-blog h3 a:hover {
+	color: var(--primary-color);
+}
+
+.content-blog span { /* Fecha */
+	color: var(--primary-color);
+	font-size: 1.3rem;
+    font-weight: 500;
+    display: block; /* En su propia línea */
+    margin-bottom: 1.5rem; /* Espacio después */
+}
+
+.content-blog p {
+	font-size: 1.4rem;
+	color: var(--light-gray-color);
+    line-height: 1.6; /* Mejor legibilidad */
+    margin-bottom: 2rem; /* Espacio antes de leer más */
+}
+
+.btn-read-more {
+	padding: 1rem 2.5rem; /* Padding ajustado */
+	background-color: var(--primary-color);
+	color: var(--white-color);
+	text-transform: uppercase;
+	font-size: 1.3rem; /* Tamaño ajustado */
+    font-weight: 600;
+	border-radius: 2rem;
+	display: inline-block;
+	cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-read-more:hover {
+	background-color: var(--dark-color);
+}
+
+/* ********************************** */
+/* FOOTER               */
+/* ********************************** */
+
+.footer {
+	background-color: var(--primary-color);
+    color: var(--white-color);
+    padding-top: 5rem; /* Más espacio superior */
+    position: relative; /* Necesario para el overlay del carrito */
+    z-index: 1; /* Por debajo del carrito */
+}
+
+.container-footer {
+    /* Usa el padding lateral del .container */
+}
+
+.menu-footer {
+	display: grid;
+    /* Columnas adaptables, mínimo 20rem, máximo 1fr. La última es más ancha */
+	grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+	gap: 3rem;
+    padding-bottom: 4rem; /* Espacio antes del copyright */
+    border-bottom: 1px solid var(--border-color-alt); /* Separador copyright */
+    margin-bottom: 3rem; /* Espacio después del separador */
+}
+
+.title-footer {
+	font-weight: 600;
+	font-size: 1.6rem;
+	text-transform: uppercase;
+    margin-bottom: 2rem; /* Espacio debajo del título */
+    color: var(--white-color); /* Asegura color blanco */
+}
+
+.contact-info,
+.information,
+.my-account,
+.newsletter {
+    /* No necesita display flex aquí si los hijos están bien */
+}
+
+.contact-info ul,
+.information ul,
+.my-account ul {
+	display: flex;
+	flex-direction: column;
+	gap: 1.2rem; /* Gap ajustado */
+}
+
+.contact-info ul li,
+.information ul li,
+.my-account ul li {
+	font-size: 1.4rem;
+	font-weight: 300;
+    line-height: 1.5;
+}
+
+/* Estilos específicos para enlaces en listas del footer */
+.information ul li a,
+.my-account ul li a,
+.contact-info ul li a { /* Añadido para tel y mail */
+	color: var(--white-color);
+	font-weight: 300;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.information ul li a:hover,
+.my-account ul li a:hover,
+.contact-info ul li a:hover {
+	color: var(--dark-color);
+    text-decoration: underline; /* Subrayado al hacer hover */
+}
+
+/* Iconos Sociales */
+.social-icons {
+	display: flex;
+    flex-wrap: wrap; /* Para pantallas pequeñas */
+	gap: 1rem; /* Gap reducido */
+    margin-top: 2rem; /* Espacio arriba */
+}
+
+.social-icons a { /* Cambiado span a 'a' en HTML */
+	border-radius: 50%;
+	width: 3.5rem; /* Tamaño ajustado */
+	height: 3.5rem; /* Tamaño ajustado */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.social-icons a:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+.social-icons span i { /* Si se usa span dentro de 'a' */
+    /* Estilos para el <i> si está dentro de <a><span><i>... */
+}
+.social-icons a i { /* Si se usa 'i' directo en 'a' */
+    color: var(--white-color);
+	font-size: 1.6rem; /* Tamaño icono */
+}
+
+/* Colores específicos redes sociales */
+.facebook { background-color: #3b5998; }
+.twitter { background-color: #00acee; }
+.youtube { background-color: #c4302b; }
+.pinterest { background-color: #c8232c; }
+.instagram { background: linear-gradient( #405de6, #833ab4, #c13584, #e1306c, #fd1d1d, #f56040, #fcaf45 ); }
+
+/* Newsletter */
+.newsletter .content p {
+	font-size: 1.4rem;
+	font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 2rem; /* Espacio antes del form */
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column; /* Apila input y botón */
+    gap: 1.5rem; /* Espacio entre ellos */
+}
+
+.newsletter input[type="email"] {
+	outline: none;
+	background: none;
+	border: none;
+	border-bottom: 2px solid var(--border-color-alt);
+	padding: 1rem 0; /* Padding vertical */
+	color: var(--white-color); /* Color texto */
+	width: 100%;
+	font-family: inherit;
+    font-size: 1.4rem;
+    transition: border-color 0.3s ease;
+}
+.newsletter input[type="email"]:focus {
+    border-color: var(--white-color); /* Borde blanco al enfocar */
+}
+
+.newsletter input[type="email"]::placeholder { /* Estilo placeholder */
+	color: rgba(255, 255, 255, 0.7); /* Blanco semitransparente */
+    font-weight: 300;
+}
+
+.newsletter button[type="submit"] {
+	border: none;
+	background-color: var(--dark-color); /* Negro */
+	color: var(--white-color);
+	text-transform: uppercase;
+	padding: 1.2rem 2.5rem; /* Padding ajustado */
+	border-radius: 2rem;
+	font-size: 1.4rem;
+	font-family: inherit;
+	cursor: pointer;
+	font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    align-self: flex-start; /* Alinea a la izquierda */
+}
+
+.newsletter button[type="submit"]:hover {
+	background-color: var(--white-color);
+	color: var(--dark-color);
+}
+
+/* Copyright */
+.copyright {
+	display: flex;
+    flex-wrap: wrap; /* Para pantallas pequeñas */
+	justify-content: space-between;
+    align-items: center; /* Centra verticalmente */
+	padding-bottom: 3rem; /* Espacio inferior */
+    gap: 1.5rem; /* Espacio entre texto e imagen */
+}
+
+.copyright p {
+	font-weight: 400;
+	font-size: 1.4rem; /* Tamaño ajustado */
+    color: rgba(255, 255, 255, 0.8); /* Blanco ligero */
+}
+
+.copyright img {
+    max-height: 2.5rem; /* Altura máxima imagen pagos */
+    width: auto; /* Ancho automático */
+}
+
+
+/* ********************************** */
+/* ESTILOS DEL CARRITO  */
+/* ********************************** */
+.cart-sidebar {
+    position: fixed; /* Fijo en la pantalla */
+    top: 0;
+    right: 0; /* Empieza fuera de la pantalla */
+    width: 35rem; /* Ancho de la barra lateral */
+    height: 100%; /* Altura completa */
+    background-color: var(--white-color);
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1); /* Sombra hacia la izquierda */
+    z-index: 100; /* Por encima de todo */
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%); /* Oculto por defecto */
+    transition: transform 0.4s ease-in-out; /* Transición suave */
+}
+
+.cart-sidebar.open {
+    transform: translateX(0); /* Se desliza hacia adentro */
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--primary-color); /* Color de fondo */
+    color: var(--white-color); /* Color de texto */
+}
+
+.cart-header h2 {
+    margin: 0; /* Quita margen por defecto */
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--white-color); /* Asegura color blanco */
+}
+
+.cart-header .close-cart {
+    font-size: 2rem;
+    color: var(--white-color); /* Color blanco para el icono de cerrar */
+    transition: color 0.3s ease;
+}
+
+.cart-header .close-cart:hover {
+    color: var(--dark-color); /* Oscurecer al hacer hover */
+}
+
+.cart-items-list {
+    flex-grow: 1; /* Ocupa el espacio restante */
+    padding: 1.5rem;
+    overflow-y: auto; /* Añade scroll si hay muchos items */
+    -webkit-overflow-scrolling: touch; /* Scroll suave en iOS */
+}
+
+.empty-cart-message {
+    text-align: center;
+    color: var(--light-gray-color);
+    font-size: 1.5rem;
+    padding: 2rem;
+}
+
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem 0;
+    gap: 1.5rem; /* Espacio entre imagen y detalles */
+}
+
+.cart-item:last-child {
+    border-bottom: none; /* Sin borde en el último item */
+}
+
+.cart-item img {
+    width: 6rem; /* Tamaño de la imagen en el carrito */
+    height: 6rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    flex-shrink: 0; /* Evita que la imagen se encoja */
+}
+
+.cart-item .item-details {
+    flex-grow: 1; /* Permite que los detalles ocupen espacio */
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-item .item-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+}
+
+.cart-item .item-price {
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.cart-item .item-quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem; /* Espacio entre botones y número */
+}
+
+.cart-item .item-quantity-control button {
+    border: 1px solid var(--border-color);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.3rem;
+    font-size: 1.4rem;
+    color: var(--dark-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.cart-item .item-quantity-control button:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+}
+
+.cart-item .item-quantity {
+    font-size: 1.5rem;
+    font-weight: 500;
+    min-width: 2rem; /* Asegura espacio para el número */
+    text-align: center;
+}
+
+
+.cart-item .remove-item {
+    font-size: 1.6rem;
+    color: var(--light-gray-color); /* Color del icono de basura */
+    margin-left: 1rem; /* Espacio a la izquierda */
+    transition: color 0.3s ease;
+    flex-shrink: 0; /* Evita que se encoja */
+}
+
+.cart-item .remove-item:hover {
+    color: #e53935; /* Rojo al hacer hover */
+}
+
+
+.cart-summary {
+    padding: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+.cart-summary button {
+    display: block; /* Botones uno debajo del otro */
+    width: 100%; /* Ancho completo */
+    padding: 1.2rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-radius: 2.5rem;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.cart-summary .btn-checkout {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+.cart-summary .btn-checkout:hover {
+    background-color: var(--dark-color);
+}
+
+.cart-summary .btn-view-cart {
+    background-color: transparent;
+    color: var(--dark-color);
+    border: 2px solid var(--dark-color);
+}
+.cart-summary .btn-view-cart:hover {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    border-color: var(--dark-color);
+}
+
+
+/* Overlay para oscurecer el fondo */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); /* Negro semitransparente */
+    z-index: 50; /* Entre el contenido y la barra lateral */
+    visibility: hidden; /* Oculto por defecto */
+    opacity: 0; /* Transparente por defecto */
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+}
+
+.cart-overlay.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ********************************** */
+/* ESTILOS MODAL VISTA RÁPIDA */
+/* ********************************** */
+.quick-view-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 150; /* Por encima de todo (incluyendo carrito) */
+    visibility: hidden; /* Oculto por defecto */
+    opacity: 0; /* Transparente por defecto */
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+}
+
+.quick-view-modal.open {
+    visibility: visible;
+    opacity: 1;
+}
+
+.quick-view-overlay { /* Mismo overlay que el carrito, pero con z-index más alto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); /* Un poco más oscuro */
+    z-index: 140; /* Por encima del carrito, por debajo de la modal */
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+}
+
+.quick-view-overlay.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+.quick-view-content {
+    background-color: var(--white-color);
+    padding: 3rem; /* Padding interno */
+    border-radius: 1rem;
+    position: relative;
+    max-width: 70rem; /* Ancho máximo */
+    width: 90%; /* Ancho en pantallas más pequeñas */
+    max-height: 90vh; /* Altura máxima */
+    overflow-y: auto; /* Scroll si el contenido es largo */
+    transform: translateY(-20px); /* Animación de entrada */
+    transition: transform 0.4s ease-in-out;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.quick-view-modal.open .quick-view-content {
+    transform: translateY(0);
+}
+
+
+.close-quick-view {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: 2.2rem;
+    color: var(--dark-color);
+    transition: color 0.3s ease;
+    z-index: 10; /* Asegura que sea clicable */
+}
+.close-quick-view:hover {
+    color: var(--primary-color);
+}
+
+
+.quick-view-details {
+    display: flex;
+    gap: 3rem; /* Espacio entre imagen y detalles */
+    flex-wrap: wrap; /* Permite que se apilen en móvil */
+    justify-content: center; /* Centra contenido en móvil */
+}
+
+.quick-view-image {
+    flex: 1 1 30rem; /* Crece y se encoge, base 30rem */
+    max-width: 30rem; /* Ancho máximo de la imagen */
+     text-align: center; /* Centra la imagen si es más pequeña que su contenedor */
+}
+.quick-view-image img {
+    border-radius: 0.8rem;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+     max-width: 100%; /* Asegura que no se salga */
+    height: auto;
+}
+
+
+.quick-view-info {
+    flex: 1 1 30rem; /* Crece y se encoge, base 30rem */
+    display: flex;
+    flex-direction: column;
+     justify-content: center; /* Centra contenido verticalmente */
+}
+
+.quick-view-name {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.quick-view-stars i {
+    font-size: 1.5rem;
+	color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+.quick-view-stars .fa-regular {
+    color: var(--border-color-alt);
+}
+
+.quick-view-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.quick-view-description {
+    font-size: 1.5rem;
+    color: var(--light-gray-color);
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.quick-view-actions .btn-button { /* Estilo del botón añadir en la modal */
+    padding: 1.2rem 3rem;
+	background-color: var(--primary-color);
+	color: var(--white-color);
+	text-transform: uppercase;
+	border-radius: 2.5rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: inline-block; /* Para que acepte padding y margin */
+}
+.quick-view-actions .btn-button:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-2px);
+}
+
+
+/* ********************************** */
+/* MEDIA QUERIES -- approx 992px (Tablets Large) */
+/* ********************************** */
+@media (max-width: 992px) {
+    html {
+		font-size: 60%; /* Reducción ligera */
+	}
+    .container {
+        max-width: 96rem;
+    }
+    .menu {
+        gap: 2rem; /* Menos espacio en menú */
+    }
+    .search-form input[type="search"] {
+        width: 15rem; /* Input más corto */
+    }
+    .search-form input[type="search"]:focus {
+        width: 20rem;
+    }
+    .content-banner h2 {
+        font-size: 4rem; /* Título banner más pequeño */
+    }
+    .gallery {
+        grid-template-rows: repeat(2, 20rem); /* Filas galería más bajas */
+    }
+    .menu-footer {
+        /* Podría pasar a 2 columnas aquí si es necesario */
+        grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    }
+     /* Ajuste del ancho de la barra lateral del carrito en tablets */
+    .cart-sidebar {
+        width: 30rem;
+    }
+    .quick-view-content {
+        padding: 2.5rem;
+    }
+    .quick-view-name {
+        font-size: 2.2rem;
+    }
+    .quick-view-price {
+        font-size: 1.8rem;
+    }
+    .quick-view-description {
+        font-size: 1.4rem;
+    }
+
+}
+
+
+/* ********************************** */
+/* MEDIA QUERIES -- 768px (Tablets Small) */
+/* ********************************** */
+@media (max-width: 768px) {
+	html {
+		font-size: 55%;
+	}
+
+	.hero {
+		padding: 2rem; /* Padding ajustado */
+	}
+
+	.customer-support {
+		display: none; /* Ocultar soporte tel */
+	}
+
+    .container-user .link-user {
+        padding-right: 0; /* Quitar padding */
+        border-right: none; /* Quitar borde */
+    }
+	.content-shopping-cart .text {
+		display: none; /* Ocultar texto "Carrito" */
+	}
+    .content-shopping-cart .number {
+        font-size: 1.6rem; /* Hacer número más visible */
+    }
+    .container-user {
+        gap: 1.5rem; /* Menos gap */
+    }
+
+	.navbar {
+		padding: 1rem 2rem;
+        position: relative; /* Para menú desplegable */
+	}
+
+	.navbar .menu-toggle {
+		display: block; /* Mostrar botón hamburguesa */
+	}
+
+	.menu {
+		display: none; /* Ocultar menú por defecto */
+        /* Estilos para menú desplegable (requiere JS) */
+        position: absolute; /* Posición absoluta para desplegar */
+        top: 100%; /* Debajo de la navbar */
+        left: 0;
+        width: 100%; /* Ancho completo */
+        background-color: var(--primary-color);
+        flex-direction: column; /* Apilar enlaces verticalmente */
+        padding: 2rem;
+        gap: 1.5rem;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1); /* Sombra */
+        z-index: 50; /* Asegura que esté encima */
+	}
+    .menu.active { /* Clase para mostrar menú con JS */
+        display: flex;
+    }
+     .menu a { /* Estilo de enlaces en el menú desplegable */
+        color: var(--dark-color); /* Color de texto */
+        padding: 1rem 0; /* Espacio vertical */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Separador sutil */
+    }
+    .menu a:last-child {
+         border-bottom: none; /* Sin borde en el último item */
+    }
+    .menu a:hover { /* Color al hacer hover */
+        color: var(--white-color);
+    }
+     /* Quitar efecto de línea inferior en el menú móvil */
+    .menu a::after {
+        display: none;
+    }
+
+
+	.search-form {
+        /* Opcional: Hacerlo ocupar más espacio o moverlo */
+        flex-grow: 1; /* Que ocupe espacio disponible */
+        margin-left: 2rem; /* Espacio desde menú toggle */
+    }
+    .search-form input[type="search"] {
+        width: 100%; /* Ocupar todo el espacio posible */
+    }
+    .search-form input[type="search"]:focus {
+        width: 100%;
+    }
+
+
+	.content-banner {
+		/* max-width: 50rem; No limitar tanto */
+		padding: 15rem 2rem; /* Menos padding vertical */
+	}
+    .content-banner h2 {
+        font-size: 3.5rem; /* Reducir más */
+    }
+    .content-banner a {
+        padding: 1rem 3rem; /* Botón más pequeño */
+    }
+
+	.container-features {
+		grid-template-columns: 1fr; /* Una columna */
+        gap: 2rem;
+	}
+    .card-feature {
+        flex-direction: column; /* Apilar icono y texto */
+        text-align: center;
+        padding: 2.5rem;
+    }
+
+	.container-categories {
+        grid-template-columns: 1fr; /* Una columna */
+        gap: 2rem;
+    }
+    .card-category {
+        height: 18rem;
+    }
+    .card-category p {
+        font-size: 2.2rem;
+    }
+
+	.container-options {
+        gap: 1rem;
+    }
+    .container-options span {
+		font-size: 1.3rem;
+		padding: 0.8rem 1.5rem;
+	}
+
+	.container-products {
+		grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); /* Ajustar minmax */
+        gap: 2rem; /* Menos gap */
+	}
+
+	.gallery {
+		grid-template-columns: repeat(2, 1fr); /* Pasar a 2 columnas */
+        grid-template-rows: repeat(3, 18rem); /* Ajustar filas */
+	}
+    .gallery-img-3 { /* Imagen grande ocupa todo el ancho */
+        grid-column: 1 / span 2;
+        grid-row: auto; /* Flujo normal */
+    }
+
+	.container-blogs {
+        grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); /* 1 o 2 columnas */
+	}
+
+	.menu-footer {
+		grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); /* 1 o 2 columnas */
+        gap: 4rem; /* Más gap vertical */
+	}
+    .title-footer {
+        margin-bottom: 1.5rem;
+    }
+
+	.copyright {
+		flex-direction: column; /* Apilar texto e imagen */
+		align-items: center; /* Centrar */
+		text-align: center;
+        gap: 2rem;
+	}
+    .copyright img {
+        order: -1; /* Imagen arriba del texto */
+    }
+
+     /* Ajuste del ancho de la barra lateral del carrito en tablets */
+    .cart-sidebar {
+        width: 85%; /* Ocupa casi todo el ancho */
+    }
+     /* Ajustes para la modal de vista rápida en tablets */
+    .quick-view-content {
+         max-width: 95%; /* Ancho en móviles */
+        padding: 2rem;
+    }
+    .quick-view-details {
+         flex-direction: column; /* Apilar imagen e info */
+        gap: 2rem;
+    }
+    .quick-view-image {
+         max-width: 20rem; /* Reducir tamaño imagen modal */
+         margin: 0 auto; /* Centrar imagen */
+    }
+    .quick-view-info {
+         text-align: center; /* Centrar texto en info */
+    }
+    .quick-view-stars {
+          justify-content: center; /* Centrar estrellas */
+    }
+    .quick-view-actions {
+        display: flex;
+         justify-content: center; /* Centrar botón de acción */
+    }
+}
+
+/* ********************************** */
+/* MEDIA QUERIES -- 480px (Móviles) */
+/* ********************************** */
+@media (max-width: 480px) {
+	html {
+		font-size: 50%; /* Tamaño base aún menor */
+	}
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .hero {
+        padding: 1.5rem;
+    }
+    .container-logo h1 a, .heading-1 { /* Reducir H1 */
+        font-size: 2.4rem;
+    }
+     h2.heading-1 { /* Reducir H2 */
+        font-size: 2.2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .container-user .fa-user,
+    .container-user .fa-basket-shopping {
+        font-size: 2.4rem; /* Iconos más pequeños */
+    }
+    .content-shopping-cart .number {
+        font-size: 1.4rem;
+    }
+    .navbar {
+        padding: 1rem;
+    }
+    .navbar .menu-toggle {
+        font-size: 2.2rem;
+    }
+    .search-form {
+        height: 3.5rem; /* Formulario búsqueda más pequeño */
+        margin-left: 1rem;
+    }
+    .search-form input[type="search"] {
+        font-size: 1.3rem;
+        padding: 0 1rem;
+    }
+    .search-form input[type="search"]:focus {
+        width: 100%;
+    }
+    .search-form .btn-search i {
+        font-size: 1.6rem;
+    }
+    .search-form .btn-search {
+        padding: 0 1rem;
+    }
+
+	.content-banner {
+		padding: 10rem 1.5rem; /* Menos padding */
+	}
+    .content-banner p {
+        font-size: 1.3rem;
+    }
+    .content-banner h2 {
+		font-size: 3rem; /* Título aún más pequeño */
+	}
+    .content-banner a {
+        font-size: 1.4rem;
+        padding: 1rem 2.5rem;
+    }
+
+	.container-features {
+		grid-template-columns: 1fr; /* Una columna */
+        gap: 2rem;
+	}
+    .card-feature {
+        flex-direction: column; /* Apilar icono y texto */
+        text-align: center;
+        padding: 2.5rem;
+    }
+
+	.container-categories {
+        grid-template-columns: 1fr; /* Una columna */
+        gap: 2rem;
+    }
+    .card-category {
+        height: 18rem;
+    }
+    .card-category p {
+        font-size: 2rem;
+    }
+
+	.container-options {
+        gap: 1rem;
+    }
+    .container-options span {
+		font-size: 1.3rem;
+		padding: 0.8rem 1.5rem;
+	}
+
+	.container-products {
+		grid-template-columns: 1fr; /* Una columna */
+		gap: 2.5rem;
+	}
+    /* Ajustes finos a card-product si es necesario en 1 columna */
+
+	.gallery {
+        grid-template-columns: 1fr; /* Una columna */
+        grid-template-rows: auto; /* Altura automática */
+        gap: 1rem;
+	}
+
+	.container-blogs {
+		grid-template-columns: 1fr; /* Una columna */
+        gap: 2.5rem;
+	}
+    .content-blog h3 {
+        font-size: 1.7rem;
+    }
+    .content-blog p {
+        font-size: 1.3rem;
+        line-height: 1.5;
+    }
+    .btn-read-more {
+        font-size: 1.2rem;
+        padding: 0.8rem 2rem;
+    }
+
+	.menu-footer {
+		grid-template-columns: 1fr; /* Una columna */
+        text-align: center; /* Centrar texto en footer */
+	}
+    .contact-info ul,
+    .information ul,
+    .my-account ul {
+        /* Podrían ocultarse o mostrarse con un toggle si son muy largas */
+        /* display: none; */
+        align-items: center; /* Centrar items si están visibles */
+    }
+    .social-icons {
+        justify-content: center; /* Centrar iconos sociales */
+    }
+    .newsletter form {
+        align-items: center; /* Centrar input y botón */
+    }
+    .newsletter button[type="submit"] {
+        align-self: center; /* Asegurar centrado botón */
+    }
+     /* Ajuste del ancho de la barra lateral del carrito en móviles pequeños */
+    .cart-sidebar {
+        width: 95%;
+    }
+     /* Ajustes para la modal de vista rápida en móviles pequeños */
+    .quick-view-content {
+        padding: 1.5rem;
+    }
+    .quick-view-name {
+        font-size: 2rem;
+    }
+    .quick-view-price {
+        font-size: 1.6rem;
+    }
+    .quick-view-description {
+        font-size: 1.3rem;
+        margin-bottom: 2rem;
+    }
+    .quick-view-actions .btn-button {
+        font-size: 1.3rem;
+        padding: 1rem 2rem;
+    }
+}
+
+/* Keyframes (Si se usan) */
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Estilos Promo Container (Si se usan) */
+.promo-container {
+    /* ... tus estilos ... */
+}
+.gif-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.gif-animado {
+    width: 300px; /* o el tamaño que prefieras */
+    animation: escala 2s infinite alternate;
+}
+
+@keyframes escala {
+    from {
+    transform: scale(1);
+    }
+    to {
+    transform: scale(1.1);
+    }
+}
+
+/* estilos para el footer */
+footer {
+    background: #777;
+    color: #151515;
+    padding: 0%;
+    margin: 0%;
+    text-overflow: var(--background-color);
+    overflow: var(--primary-color);
+    border-radius: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05)
+    
+}
+
+.container-footer {
+    /* Usa el padding lateral del .container */
+}
+
+/* ===== Estilos del Footer Animado Profesional ===== */
+.footer-profesional {
+  background: linear-gradient(to right, #1e1e2f, #2e2e48);
+  color: #f1f1f1;
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease-out;
+}
+
+.footer-profesional a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+.footer-profesional a:hover {
+  text-decoration: underline;
+}
+
+/* Fondo animado sutil (burbujas suaves) */
+.footer-profesional::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 5%, transparent 80%);
+  animation: floatingGlow 15s linear infinite;
+  z-index: 0;
+}
+
+@keyframes floatingGlow {
+from {
+    transform: translate(0%, 0%);
+}
+to {
+    transform: translate(50%, 50%);
+}
+}
+
+.footer-content {
+position: relative;
+z-index: 1;
+}
+
+/* Clase que activa la animación al aparecer en pantalla */
+.footer-visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* Estilo base para las imágenes de tarjetas de crédito */
+.credit-card {
+  border-radius: 12px; /* Bordes redondeados */
+  transition: transform 0.5s ease, box-shadow 0.5s ease; /* Transiciones suaves */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra sutil inicial */
+  position: relative;
+  overflow: hidden; /* Oculta el brillo que se sale del contenedor */
+}
+
+/* Efecto de brillo diagonal (simula reflejo al pasar el mouse) */
+.credit-card::after {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.15) 0%, transparent 60%);
+  transform: rotate(25deg);
+  transition: all 0.75s ease-in-out;
+  pointer-events: none; /* No interfiere con clics */
+}
+
+/* Efecto cuando el usuario pasa el mouse por encima */
+.credit-card:hover {
+  transform: scale(1.05) rotate(0.5deg); /* Aumenta tamaño ligeramente y gira un poco */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25); /* Sombra más pronunciada */
+}
+
+/* Mueve el reflejo diagonal al hacer hover */
+.credit-card:hover::after {
+  top: 100%;
+  left: 100%;
+}
